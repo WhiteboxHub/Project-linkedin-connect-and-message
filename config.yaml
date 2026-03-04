@@ -1,0 +1,10 @@
+# config.yaml
+# Default message for connection requests (if needed)
+CONNECTION_MESSAGE: "Hi, I'd like to connect with you!"
+
+# Message to send after they accept
+OUTREACH_MESSAGE: "Hi {name}, thanks for connecting! I noticed your profile and would love to chat about potential collaborations."
+
+# Batch sizes
+CONNECTION_BATCH_SIZE: 1
+MESSAGE_BATCH_SIZE: 20
